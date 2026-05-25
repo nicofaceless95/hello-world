@@ -2,7 +2,7 @@
 
 A small Python utility that greets you by name.
 
-## Uasge
+## Usage
 
 ```bash
 python greet.py Alice
@@ -10,6 +10,6 @@ python greet.py Alice
 
 Output: `Hello, Alice!`
 
-## Requirments
+## Requirements
 
 - Python 3.8+
